@@ -37,6 +37,7 @@
     mullvad-vpn
     feishin # jellyfin client
     moonlight-qt # Game streaming client
+    firefox
 
     # Other apps
     restic # for backup
