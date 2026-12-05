@@ -36,6 +36,7 @@
     cursor-cli # Cli for cursor.com
     mullvad-vpn
     feishin # jellyfin client
+    moonlight-qt # Game streaming client
 
     # Other apps
     restic # for backup
