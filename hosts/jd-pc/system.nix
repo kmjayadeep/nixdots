@@ -4,9 +4,6 @@
   pkgs,
   ...
 }: {
-  # Living room light follows this PC's sleep/wake/boot/shutdown (modules/home-assistant-sleep.nix).
-  services.haLightHooks.enable = true;
-
   # Chromium uses the Raphael iGPU as its GBM device while decoding/displaying on the
   # 7900 GRE. Since Mesa 26.3 importing those frames fails (gbm_bo_import), the GPU
   # process crashes 3x and the browser falls back to software rendering. Pin to the dGPU.
